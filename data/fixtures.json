@@ -1,0 +1,1394 @@
+[
+  {
+    "match_id": "M001",
+    "competition": "International Friendly",
+    "home_team": "Argentina",
+    "away_team": "Brazil",
+    "date": "2025-12-01",
+    "time": "20:00",
+    "venue": "Maracanã",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M002",
+    "competition": "International Friendly",
+    "home_team": "Bangladesh",
+    "away_team": "Maldives",
+    "date": "2025-12-01",
+    "time": "15:00",
+    "venue": "Dhaka",
+    "status": "live",
+    "current_minute": 67,
+    "score": "1 - 0",
+    "note": "2nd half - Bangladesh leading"
+  },
+  {
+    "match_id": "M003",
+    "competition": "Ireland in Bangladesh T20I Series",
+    "home_team": "Bangladesh",
+    "away_team": "Ireland",
+    "date": "2025-12-02",
+    "time": "17:30",
+    "venue": "Chattogram",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M004",
+    "competition": "FIFA World Cup Qualifier",
+    "home_team": "Spain",
+    "away_team": "Georgia",
+    "date": "2025-12-05",
+    "time": "19:00",
+    "venue": "Madrid",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M005",
+    "competition": "FIFA World Cup Qualifier",
+    "home_team": "England",
+    "away_team": "Switzerland",
+    "date": "2025-12-06",
+    "time": "18:00",
+    "venue": "Wembley",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M006",
+    "competition": "FIFA World Cup Qualifier",
+    "home_team": "Germany",
+    "away_team": "Poland",
+    "date": "2025-12-06",
+    "time": "20:00",
+    "venue": "Berlin",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M007",
+    "competition": "ICC Test Championship",
+    "home_team": "India",
+    "away_team": "Australia",
+    "date": "2025-12-07",
+    "time": "10:00",
+    "venue": "Mumbai",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M008",
+    "competition": "ICC Test Championship",
+    "home_team": "South Africa",
+    "away_team": "England",
+    "date": "2025-12-08",
+    "time": "10:30",
+    "venue": "Cape Town",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M009",
+    "competition": "ICC ODI Series",
+    "home_team": "Pakistan",
+    "away_team": "Sri Lanka",
+    "date": "2025-12-09",
+    "time": "14:00",
+    "venue": "Karachi",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M010",
+    "competition": "Premier League",
+    "home_team": "Manchester United",
+    "away_team": "Liverpool",
+    "date": "2025-12-10",
+    "time": "17:30",
+    "venue": "Old Trafford",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M011",
+    "home_team": "Chelsea",
+    "away_team": "Arsenal",
+    "competition": "Premier League",
+    "date": "2025-12-10",
+    "time": "20:00",
+    "venue": "Stamford Bridge",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M012",
+    "competition": "Premier League",
+    "home_team": "Manchester City",
+    "away_team": "Tottenham",
+    "date": "2025-12-11",
+    "time": "18:00",
+    "venue": "Etihad Stadium",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M013",
+    "competition": "BBL T20",
+    "home_team": "Sydney Sixers",
+    "away_team": "Melbourne Stars",
+    "date": "2025-12-12",
+    "time": "19:30",
+    "venue": "Sydney",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M014",
+    "competition": "BBL T20",
+    "home_team": "Perth Scorchers",
+    "away_team": "Brisbane Heat",
+    "date": "2025-12-12",
+    "time": "16:00",
+    "venue": "Perth",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M015",
+    "competition": "BBL T20",
+    "home_team": "Hobart Hurricanes",
+    "away_team": "Adelaide Strikers",
+    "date": "2025-12-13",
+    "time": "17:00",
+    "venue": "Hobart",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M016",
+    "competition": "La Liga",
+    "home_team": "Barcelona",
+    "away_team": "Real Madrid",
+    "date": "2025-12-14",
+    "time": "21:00",
+    "venue": "Camp Nou",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M017",
+    "competition": "La Liga",
+    "home_team": "Atletico Madrid",
+    "away_team": "Sevilla",
+    "date": "2025-12-15",
+    "time": "18:00",
+    "venue": "Madrid",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M018",
+    "competition": "ICC Champions Trophy",
+    "home_team": "India",
+    "away_team": "Bangladesh",
+    "date": "2025-12-15",
+    "time": "14:00",
+    "venue": "Chinnaswamy",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M019",
+    "competition": "ICC Champions Trophy",
+    "home_team": "Australia",
+    "away_team": "New Zealand",
+    "date": "2025-12-16",
+    "time": "10:00",
+    "venue": "Melbourne",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M020",
+    "competition": "FIFA World Cup Final",
+    "home_team": "Argentina",
+    "away_team": "France",
+    "date": "2025-12-18",
+    "time": "19:00",
+    "venue": "Lusail Stadium",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M021",
+    "competition": "SA20 League",
+    "home_team": "Paarl Royals",
+    "away_team": "Joburg Super Kings",
+    "date": "2025-12-19",
+    "time": "17:00",
+    "venue": "Paarl",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M022",
+    "competition": "SA20 League",
+    "home_team": "MI Cape Town",
+    "away_team": "Durban Super Giants",
+    "date": "2025-12-19",
+    "time": "20:00",
+    "venue": "Cape Town",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M023",
+    "competition": "International Friendly",
+    "home_team": "Japan",
+    "away_team": "South Korea",
+    "date": "2025-12-20",
+    "time": "16:00",
+    "venue": "Tokyo",
+    "status": "finished",
+    "score": "2 - 1"
+  },
+  {
+    "match_id": "M024",
+    "competition": "International Friendly",
+    "home_team": "USA",
+    "away_team": "Mexico",
+    "date": "2025-12-20",
+    "time": "20:00",
+    "venue": "California",
+    "status": "finished",
+    "score": "1 - 1"
+  },
+
+  {
+    "match_id": "M025",
+    "competition": "PSL",
+    "home_team": "Karachi Kings",
+    "away_team": "Lahore Qalandars",
+    "date": "2025-12-21",
+    "time": "18:00",
+    "venue": "Karachi",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M026",
+    "competition": "PSL",
+    "home_team": "Islamabad United",
+    "away_team": "Peshawar Zalmi",
+    "date": "2025-12-21",
+    "time": "15:00",
+    "venue": "Islamabad",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M027",
+    "competition": "Serie A",
+    "home_team": "Juventus",
+    "away_team": "AC Milan",
+    "date": "2025-12-22",
+    "time": "21:00",
+    "venue": "Turin",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M028",
+    "competition": "Serie A",
+    "home_team": "Inter Milan",
+    "away_team": "Roma",
+    "date": "2025-12-23",
+    "time": "19:00",
+    "venue": "Milan",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M029",
+    "competition": "IPL",
+    "home_team": "Mumbai Indians",
+    "away_team": "Chennai Super Kings",
+    "date": "2026-03-20",
+    "time": "19:30",
+    "venue": "Mumbai",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M030",
+    "competition": "IPL",
+    "home_team": "RCB",
+    "away_team": "Kolkata Knight Riders",
+    "date": "2026-03-21",
+    "time": "19:30",
+    "venue": "Bengaluru",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M031",
+    "competition": "Bundesliga",
+    "home_team": "Bayern Munich",
+    "away_team": "Borussia Dortmund",
+    "date": "2026-01-05",
+    "time": "20:30",
+    "venue": "Munich",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M032",
+    "competition": "Bundesliga",
+    "home_team": "Leipzig",
+    "away_team": "Leverkusen",
+    "date": "2026-01-06",
+    "time": "18:00",
+    "venue": "Leipzig",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M033",
+    "competition": "CPL",
+    "home_team": "Guyana Amazon Warriors",
+    "away_team": "Trinbago Knight Riders",
+    "date": "2026-08-15",
+    "time": "12:00",
+    "venue": "Guyana",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M034",
+    "competition": "CPL",
+    "home_team": "Jamaica Tallawahs",
+    "away_team": "Barbados Royals",
+    "date": "2026-08-16",
+    "time": "14:30",
+    "venue": "Jamaica",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M035",
+    "competition": "UEFA Champions League",
+    "home_team": "Real Madrid",
+    "away_team": "Manchester City",
+    "date": "2026-02-14",
+    "time": "20:00",
+    "venue": "Madrid",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M036",
+    "competition": "UEFA Champions League",
+    "home_team": "PSG",
+    "away_team": "Bayern Munich",
+    "date": "2026-02-15",
+    "time": "21:00",
+    "venue": "Paris",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M037",
+    "competition": "Asia Cup",
+    "home_team": "India",
+    "away_team": "Pakistan",
+    "date": "2026-09-10",
+    "time": "15:00",
+    "venue": "Dubai",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M038",
+    "competition": "Asia Cup",
+    "home_team": "Sri Lanka",
+    "away_team": "Bangladesh",
+    "date": "2026-09-11",
+    "time": "14:00",
+    "venue": "Dubai",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M039",
+    "competition": "EPL",
+    "home_team": "Liverpool",
+    "away_team": "Newcastle",
+    "date": "2026-01-20",
+    "time": "17:00",
+    "venue": "Anfield",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M040",
+    "competition": "EPL",
+    "home_team": "Aston Villa",
+    "away_team": "Manchester United",
+    "date": "2026-01-21",
+    "time": "20:00",
+    "venue": "Villa Park",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M041",
+    "competition": "Super Smash",
+    "home_team": "Auckland Aces",
+    "away_team": "Wellington Firebirds",
+    "date": "2026-01-10",
+    "time": "11:00",
+    "venue": "Auckland",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M042",
+    "competition": "Super Smash",
+    "home_team": "Canterbury Kings",
+    "away_team": "Otago Volts",
+    "date": "2026-01-11",
+    "time": "12:00",
+    "venue": "Christchurch",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M043",
+    "competition": "MLS",
+    "home_team": "LA Galaxy",
+    "away_team": "Inter Miami",
+    "date": "2026-03-12",
+    "time": "19:00",
+    "venue": "Los Angeles",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M044",
+    "competition": "MLS",
+    "home_team": "Seattle Sounders",
+    "away_team": "Portland Timbers",
+    "date": "2026-03-13",
+    "time": "18:00",
+    "venue": "Seattle",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M045",
+    "competition": "International Friendly",
+    "home_team": "Netherlands",
+    "away_team": "Belgium",
+    "date": "2026-04-02",
+    "time": "20:00",
+    "venue": "Amsterdam",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M046",
+    "competition": "International Friendly",
+    "home_team": "Portugal",
+    "away_team": "Italy",
+    "date": "2026-04-03",
+    "time": "19:00",
+    "venue": "Lisbon",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M047",
+    "competition": "International Cricket",
+    "home_team": "West Indies",
+    "away_team": "Bangladesh",
+    "date": "2026-05-15",
+    "time": "14:00",
+    "venue": "Barbados",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M048",
+    "competition": "International Cricket",
+    "home_team": "New Zealand",
+    "away_team": "Pakistan",
+    "date": "2026-05-16",
+    "time": "10:00",
+    "venue": "Auckland",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M049",
+    "competition": "FA Cup",
+    "home_team": "Arsenal",
+    "away_team": "Leicester City",
+    "date": "2026-02-02",
+    "time": "18:30",
+    "venue": "London",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M050",
+    "competition": "FA Cup",
+    "home_team": "Chelsea",
+    "away_team": "Everton",
+    "date": "2026-02-03",
+    "time": "20:00",
+    "venue": "London",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M051",
+    "competition": "English Premier League",
+    "home_team": "Manchester United",
+    "away_team": "Chelsea",
+    "date": "2025-12-05",
+    "time": "20:00",
+    "venue": "Old Trafford",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M052",
+    "competition": "Big Bash League",
+    "home_team": "Sydney Sixers",
+    "away_team": "Melbourne Stars",
+    "date": "2025-12-05",
+    "time": "18:30",
+    "venue": "SCG",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M053",
+    "competition": "La Liga",
+    "home_team": "Real Madrid",
+    "away_team": "Sevilla",
+    "date": "2025-12-06",
+    "time": "21:00",
+    "venue": "Santiago Bernabéu",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M054",
+    "competition": "Pakistan Super League",
+    "home_team": "Karachi Kings",
+    "away_team": "Lahore Qalandars",
+    "date": "2025-12-06",
+    "time": "17:00",
+    "venue": "Karachi",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M055",
+    "competition": "Serie A",
+    "home_team": "Juventus",
+    "away_team": "Inter Milan",
+    "date": "2025-12-06",
+    "time": "19:30",
+    "venue": "Allianz Stadium",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M056",
+    "competition": "Bangladesh Premier League",
+    "home_team": "Dhaka Dominators",
+    "away_team": "Chattogram Challengers",
+    "date": "2025-12-07",
+    "time": "18:00",
+    "venue": "Dhaka",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M057",
+    "competition": "UEFA Champions League",
+    "home_team": "Barcelona",
+    "away_team": "Bayern Munich",
+    "date": "2025-12-08",
+    "time": "20:00",
+    "venue": "Camp Nou",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M058",
+    "competition": "IPL",
+    "home_team": "Mumbai Indians",
+    "away_team": "Chennai Super Kings",
+    "date": "2025-12-09",
+    "time": "19:30",
+    "venue": "Wankhede Stadium",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M059",
+    "competition": "FIFA World Cup Qualifier",
+    "home_team": "Germany",
+    "away_team": "Netherlands",
+    "date": "2025-12-09",
+    "time": "20:00",
+    "venue": "Berlin",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M060",
+    "competition": "Test Series – India vs Australia",
+    "home_team": "Australia",
+    "away_team": "India",
+    "date": "2025-12-10",
+    "time": "10:00",
+    "venue": "Melbourne",
+    "status": "scheduled"
+  }
+  ,
+  {
+    "match_id": "M061",
+    "competition": "Premier League",
+    "home_team": "Liverpool",
+    "away_team": "Arsenal",
+    "date": "2025-12-10",
+    "time": "20:00",
+    "venue": "Anfield",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M062",
+    "competition": "BPL",
+    "home_team": "Rangpur Riders",
+    "away_team": "Sylhet Strikers",
+    "date": "2025-12-11",
+    "time": "18:30",
+    "venue": "Rangpur",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M063",
+    "competition": "Eredivisie",
+    "home_team": "Ajax",
+    "away_team": "PSV",
+    "date": "2025-12-11",
+    "time": "21:00",
+    "venue": "Amsterdam Arena",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M064",
+    "competition": "SA20 League",
+    "home_team": "Joburg Super Kings",
+    "away_team": "Durban Super Giants",
+    "date": "2025-12-12",
+    "time": "17:00",
+    "venue": "Johannesburg",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M065",
+    "competition": "UEFA Europa League",
+    "home_team": "Roma",
+    "away_team": "Ajax",
+    "date": "2025-12-12",
+    "time": "20:00",
+    "venue": "Stadio Olimpico",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M066",
+    "competition": "ODI Series – Pakistan vs Sri Lanka",
+    "home_team": "Pakistan",
+    "away_team": "Sri Lanka",
+    "date": "2025-12-13",
+    "time": "14:00",
+    "venue": "Lahore",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M067",
+    "competition": "La Liga",
+    "home_team": "Atletico Madrid",
+    "away_team": "Villarreal",
+    "date": "2025-12-13",
+    "time": "20:00",
+    "venue": "Wanda Metropolitano",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M068",
+    "competition": "LPL",
+    "home_team": "Jaffna Kings",
+    "away_team": "Galle Titans",
+    "date": "2025-12-14",
+    "time": "19:30",
+    "venue": "Colombo",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M069",
+    "competition": "Bundesliga",
+    "home_team": "Dortmund",
+    "away_team": "RB Leipzig",
+    "date": "2025-12-14",
+    "time": "18:30",
+    "venue": "Signal Iduna Park",
+    "status": "scheduled"
+  }
+  ,
+
+  {
+    "match_id": "M070",
+    "competition": "IPL",
+    "home_team": "Kolkata Knight Riders",
+    "away_team": "Sunrisers Hyderabad",
+    "date": "2025-12-15",
+    "time": "19:30",
+    "venue": "Eden Gardens",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M071",
+    "competition": "FIFA World Cup Qualifier",
+    "home_team": "Italy",
+    "away_team": "Portugal",
+    "date": "2025-12-15",
+    "time": "20:00",
+    "venue": "Rome",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M072",
+    "competition": "BPL",
+    "home_team": "Comilla Victorians",
+    "away_team": "Khulna Tigers",
+    "date": "2025-12-16",
+    "time": "18:00",
+    "venue": "Comilla",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M073",
+    "competition": "Premier League",
+    "home_team": "Tottenham",
+    "away_team": "Manchester City",
+    "date": "2025-12-16",
+    "time": "20:00",
+    "venue": "Tottenham Stadium",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M074",
+    "competition": "ODI Series – England vs New Zealand",
+    "home_team": "England",
+    "away_team": "New Zealand",
+    "date": "2025-12-17",
+    "time": "10:30",
+    "venue": "Lord's",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M075",
+    "competition": "La Liga",
+    "home_team": "Barcelona",
+    "away_team": "Valencia",
+    "date": "2025-12-17",
+    "time": "20:00",
+    "venue": "Camp Nou",
+    "status": "scheduled"
+  }
+  ,
+
+  {
+    "match_id": "M076",
+    "competition": "SA20",
+    "home_team": "MI Cape Town",
+    "away_team": "Pretoria Capitals",
+    "date": "2025-12-18",
+    "time": "17:30",
+    "venue": "Cape Town",
+    "status": "scheduled"
+  },
+  
+  {
+    "match_id": "M077",
+    "competition": "Bundesliga",
+    "home_team": "Bayern Munich",
+    "away_team": "Stuttgart",
+    "date": "2025-12-18",
+    "time": "18:30",
+    "venue": "Allianz Arena",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M078",
+    "competition": "FIFA Friendly",
+    "home_team": "Brazil",
+    "away_team": "England",
+    "date": "2025-12-19",
+    "time": "20:00",
+    "venue": "Rio de Janeiro",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M079",
+    "competition": "IPL",
+    "home_team": "Royal Challengers Bangalore",
+    "away_team": "Delhi Capitals",
+    "date": "2025-12-19",
+    "time": "19:30",
+    "venue": "Bengaluru",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M080",
+    "competition": "ODI Series – Bangladesh vs Afghanistan",
+    "home_team": "Bangladesh",
+    "away_team": "Afghanistan",
+    "date": "2025-12-20",
+    "time": "14:00",
+    "venue": "Dhaka",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M081",
+    "competition": "Premier League",
+    "home_team": "Chelsea",
+    "away_team": "Liverpool",
+    "date": "2025-12-20",
+    "time": "20:00",
+    "venue": "Stamford Bridge",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M082",
+    "competition": "Big Bash League",
+    "home_team": "Adelaide Strikers",
+    "away_team": "Hobart Hurricanes",
+    "date": "2025-12-21",
+    "time": "18:00",
+    "venue": "Adelaide",
+    "status": "scheduled"
+  }
+  
+  ,
+
+  {
+    "match_id": "M083",
+    "competition": "La Liga",
+    "home_team": "Real Sociedad",
+    "away_team": "Real Betis",
+    "date": "2025-12-21",
+    "time": "19:30",
+    "venue": "Anoeta",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M084",
+    "competition": "PSL",
+    "home_team": "Multan Sultans",
+    "away_team": "Peshawar Zalmi",
+    "date": "2025-12-22",
+    "time": "17:00",
+    "venue": "Multan",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M085",
+    "competition": "Europa League",
+    "home_team": "West Ham",
+    "away_team": "Benfica",
+    "date": "2025-12-22",
+    "time": "20:00",
+    "venue": "London Stadium",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M086",
+    "competition": "Test Series – South Africa vs West Indies",
+    "home_team": "South Africa",
+    "away_team": "West Indies",
+    "date": "2025-12-23",
+    "time": "10:00",
+    "venue": "Centurion",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M087",
+    "competition": "Premier League",
+    "home_team": "Newcastle United",
+    "away_team": "Everton",
+    "date": "2025-12-23",
+    "time": "20:00",
+    "venue": "St James' Park",
+    "status": "scheduled"
+  }
+  
+  
+  ,
+  {
+    "match_id": "M088",
+    "competition": "ODI Series – Sri Lanka vs Zimbabwe",
+    "home_team": "Sri Lanka",
+    "away_team": "Zimbabwe",
+    "date": "2025-12-24",
+    "time": "14:00",
+    "venue": "Kandy",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M089",
+    "competition": "Bundesliga",
+    "home_team": "Leverkusen",
+    "away_team": "Freiburg",
+    "date": "2025-12-24",
+    "time": "19:00",
+    "venue": "Leverkusen",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M090",
+    "competition": "IPL",
+    "home_team": "Punjab Kings",
+    "away_team": "Rajasthan Royals",
+    "date": "2025-12-25",
+    "time": "19:30",
+    "venue": "Mohali",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M091",
+    "competition": "FIFA Friendly",
+    "home_team": "France",
+    "away_team": "Belgium",
+    "date": "2025-12-25",
+    "time": "20:00",
+    "venue": "Paris",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M092",
+    "competition": "BPL",
+    "home_team": "Barishal",
+    "away_team": "Sylhet",
+    "date": "2025-12-26",
+    "time": "18:00",
+    "venue": "Barishal",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M093",
+    "competition": "La Liga",
+    "home_team": "Mallorca",
+    "away_team": "Granada",
+    "date": "2025-12-26",
+    "time": "20:00",
+    "venue": "Mallorca",
+    "status": "scheduled"
+  }
+  
+  ,
+  {
+    "match_id": "M094",
+    "competition": "BBL",
+    "home_team": "Perth Scorchers",
+    "away_team": "Brisbane Heat",
+    "date": "2025-12-27",
+    "time": "18:00",
+    "venue": "Perth",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M095",
+    "competition": "Premier League",
+    "home_team": "Brighton",
+    "away_team": "Aston Villa",
+    "date": "2025-12-27",
+    "time": "20:00",
+    "venue": "Falmer Stadium",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M096",
+    "competition": "LPL",
+    "home_team": "Colombo Strikers",
+    "away_team": "Dambulla Aura",
+    "date": "2025-12-28",
+    "time": "19:00",
+    "venue": "Colombo",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M097",
+    "competition": "FIFA Qualifier",
+    "home_team": "Spain",
+    "away_team": "Croatia",
+    "date": "2025-12-28",
+    "time": "21:00",
+    "venue": "Madrid",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M098",
+    "competition": "ODI – India vs Sri Lanka",
+    "home_team": "India",
+    "away_team": "Sri Lanka",
+    "date": "2025-12-29",
+    "time": "14:00",
+    "venue": "Delhi",
+    "status": "scheduled"
+  }
+  
+  ,
+  {
+    "match_id": "M099",
+    "competition": "PSL",
+    "home_team": "Islamabad United",
+    "away_team": "Quetta Gladiators",
+    "date": "2025-12-29",
+    "time": "17:00",
+    "venue": "Islamabad",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M100",
+    "competition": "La Liga",
+    "home_team": "Barcelona",
+    "away_team": "Getafe",
+    "date": "2025-12-29",
+    "time": "20:00",
+    "venue": "Camp Nou",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M101",
+    "competition": "Bangladesh Premier League",
+    "home_team": "Dhaka Dominators",
+    "away_team": "Sylhet Strikers",
+    "date": "2025-12-20",
+    "time": "13:00",
+    "venue": "Mirpur Stadium",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M102",
+    "competition": "La Liga",
+    "home_team": "Real Madrid",
+    "away_team": "Villarreal",
+    "date": "2025-12-20",
+    "time": "20:00",
+    "venue": "Santiago Bernabéu",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M103",
+    "competition": "Big Bash League",
+    "home_team": "Sydney Thunder",
+    "away_team": "Melbourne Stars",
+    "date": "2025-12-21",
+    "time": "10:30",
+    "venue": "Sydney Showground Stadium",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M104",
+    "competition": "English Premier League",
+    "home_team": "Liverpool",
+    "away_team": "Tottenham",
+    "date": "2025-12-21",
+    "time": "18:30",
+    "venue": "Anfield",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M105",
+    "competition": "Pakistan Super League",
+    "home_team": "Peshawar Zalmi",
+    "away_team": "Lahore Qalandars",
+    "date": "2025-12-22",
+    "time": "17:00",
+    "venue": "Gaddafi Stadium",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M106",
+    "competition": "UEFA Champions League",
+    "home_team": "Juventus",
+    "away_team": "Ajax",
+    "date": "2025-12-22",
+    "time": "20:00",
+    "venue": "Allianz Stadium",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M107",
+    "competition": "Sri Lanka Tour of India",
+    "home_team": "India",
+    "away_team": "Sri Lanka",
+    "date": "2025-12-23",
+    "time": "14:00",
+    "venue": "Eden Gardens",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M108",
+    "competition": "Serie A",
+    "home_team": "Inter Milan",
+    "away_team": "Napoli",
+    "date": "2025-12-23",
+    "time": "19:45",
+    "venue": "San Siro",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M109",
+    "competition": "Caribbean Premier League",
+    "home_team": "Guyana Amazon Warriors",
+    "away_team": "Jamaica Tallawahs",
+    "date": "2025-12-24",
+    "time": "16:00",
+    "venue": "Providence Stadium",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M110",
+    "competition": "Bundesliga",
+    "home_team": "Bayern Munich",
+    "away_team": "Hoffenheim",
+    "date": "2025-12-24",
+    "time": "18:30",
+    "venue": "Allianz Arena",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M111",
+    "competition": "The Ashes",
+    "home_team": "England",
+    "away_team": "Australia",
+    "date": "2025-12-26",
+    "time": "10:00",
+    "venue": "MCG",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M112",
+    "competition": "Ligue 1",
+    "home_team": "PSG",
+    "away_team": "Marseille",
+    "date": "2025-12-26",
+    "time": "20:00",
+    "venue": "Parc des Princes",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M113",
+    "competition": "IPL",
+    "home_team": "Kolkata Knight Riders",
+    "away_team": "Chennai Super Kings",
+    "date": "2025-12-27",
+    "time": "15:30",
+    "venue": "Eden Gardens",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M114",
+    "competition": "FIFA Club World Cup",
+    "home_team": "Real Madrid",
+    "away_team": "Al Ahly",
+    "date": "2025-12-27",
+    "time": "19:00",
+    "venue": "Doha Stadium",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M115",
+    "competition": "Australia Big Bash",
+    "home_team": "Perth Scorchers",
+    "away_team": "Adelaide Strikers",
+    "date": "2025-12-28",
+    "time": "11:00",
+    "venue": "Optus Stadium",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M116",
+    "competition": "Eredivisie",
+    "home_team": "PSV",
+    "away_team": "AZ Alkmaar",
+    "date": "2025-12-28",
+    "time": "20:00",
+    "venue": "Philips Stadion",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M117",
+    "competition": "Bangladesh Premier League",
+    "home_team": "Khulna Tigers",
+    "away_team": "Rangpur Riders",
+    "date": "2025-12-29",
+    "time": "13:00",
+    "venue": "Sylhet Stadium",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M118",
+    "competition": "UEFA Europa League",
+    "home_team": "Arsenal",
+    "away_team": "Sporting CP",
+    "date": "2025-12-29",
+    "time": "20:00",
+    "venue": "Emirates Stadium",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M119",
+    "competition": "Pakistan Tour of New Zealand",
+    "home_team": "New Zealand",
+    "away_team": "Pakistan",
+    "date": "2025-12-30",
+    "time": "12:30",
+    "venue": "Wellington",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M120",
+    "competition": "MLS",
+    "home_team": "LA Galaxy",
+    "away_team": "Seattle Sounders",
+    "date": "2025-12-30",
+    "time": "17:00",
+    "venue": "Dignity Health Sports Park",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M121",
+    "competition": "CPL",
+    "home_team": "Barbados Royals",
+    "away_team": "Trinbago Knight Riders",
+    "date": "2026-01-01",
+    "time": "16:00",
+    "venue": "Kensington Oval",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M122",
+    "competition": "Premier League",
+    "home_team": "Chelsea",
+    "away_team": "Brighton",
+    "date": "2026-01-01",
+    "time": "18:30",
+    "venue": "Stamford Bridge",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M123",
+    "competition": "IPL",
+    "home_team": "Sunrisers Hyderabad",
+    "away_team": "Royal Challengers Bangalore",
+    "date": "2026-01-02",
+    "time": "15:30",
+    "venue": "Hyderabad",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M124",
+    "competition": "La Liga",
+    "home_team": "Barcelona",
+    "away_team": "Girona",
+    "date": "2026-01-02",
+    "time": "20:00",
+    "venue": "Camp Nou",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M125",
+    "competition": "Asia Cup",
+    "home_team": "Pakistan",
+    "away_team": "Sri Lanka",
+    "date": "2026-01-03",
+    "time": "14:00",
+    "venue": "Dubai",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M126",
+    "competition": "Serie A",
+    "home_team": "Roma",
+    "away_team": "Lazio",
+    "date": "2026-01-03",
+    "time": "19:45",
+    "venue": "Stadio Olimpico",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M127",
+    "competition": "BPL",
+    "home_team": "Comilla Victorians",
+    "away_team": "Fortune Barishal",
+    "date": "2026-01-04",
+    "time": "13:00",
+    "venue": "Mirpur Stadium",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M128",
+    "competition": "Bundesliga",
+    "home_team": "Dortmund",
+    "away_team": "RB Leipzig",
+    "date": "2026-01-04",
+    "time": "18:30",
+    "venue": "Signal Iduna Park",
+    "status": "scheduled"
+  },
+
+  {
+    "match_id": "M129",
+    "competition": "NZ Super Smash",
+    "home_team": "Auckland Aces",
+    "away_team": "Canterbury Kings",
+    "date": "2026-01-05",
+    "time": "11:00",
+    "venue": "Auckland",
+    "status": "scheduled"
+  },
+  {
+    "match_id": "M130",
+    "competition": "Saudi Pro League",
+    "home_team": "Al Nassr",
+    "away_team": "Al Hilal",
+    "date": "2026-01-05",
+    "time": "20:00",
+    "venue": "Riyadh",
+    "status": "scheduled"
+  }
+
+  
+]

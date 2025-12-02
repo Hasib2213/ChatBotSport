@@ -1,0 +1,104 @@
+# =============================================
+# BD Cricket Live Project – .gitignore
+# =============================================
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.mypy_cache/
+.pytest_cache/
+.hypothesis/
+.pyre/
+
+# Virtual Environment (if you create one)
+env/
+venv/
+ENV/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.example
+
+# IDE / Editors
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+streamlit_config.toml
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Logs & databases
+*.log
+*.sqlite3
+*.db
+
+# Build / Dist
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# FastAPI / Uvicorn
+uvicorn.log
+
+# MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Optional: hide your API keys even if accidentally committed
+# (already in .env, but extra safety)
+api_keys.txt
+secrets/
+
+# Project-specific
+data/fixtures.json.bak
+data/*.bak
+*.backup
